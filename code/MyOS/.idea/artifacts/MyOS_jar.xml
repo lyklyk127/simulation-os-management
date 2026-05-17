@@ -1,0 +1,8 @@
+<component name="ArtifactManager">
+  <artifact type="jar" name="MyOS:jar">
+    <output-path>$PROJECT_DIR$/out/artifacts/MyOS_jar</output-path>
+    <root id="archive" name="MyOS.jar">
+      <element id="module-output" name="MyOS" />
+    </root>
+  </artifact>
+</component>
